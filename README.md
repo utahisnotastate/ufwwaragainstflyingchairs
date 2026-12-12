@@ -1,10 +1,20 @@
 # Future Disclosure Propulsion
 
+Public repository: [https://github.com/utahisnotastate/ufwwaragainstflyingchairs](https://github.com/utahisnotastate/ufwwaragainstflyingchairs)
+
 An open educational knowledge base built from the notebook [Future Disclosure _Propulsion_.md](source/Future%20Disclosure%20_Propulsion_.md). The notebook presents a chain of propulsion, vacuum, time, mathematics, and device ideas in the voice of a future briefing. This repository archives that notebook, summarizes what it claims, and turns the material into tutorials, lessons, labs, and reference pages for many kinds of readers.
 
 The teaching edition keeps the notebook's pictures because they are memorable. It also keeps measurement, units, safety, and evidence in view, so a reader can tell a working demonstration from a speculative extension.
 
 Start with [SAFETY.md](SAFETY.md) before any hands-on work. The plan for the library is in [PLAN.md](PLAN.md).
+
+## Start here
+
+1. Read [SAFETY.md](SAFETY.md) and [SCIENCE-STATUS.md](SCIENCE-STATUS.md).
+2. Choose a reader path in [audiences/README.md](audiences/README.md).
+3. Use the findings table below when you want a specific notebook claim.
+4. Use [docs/curriculum/study-paths.md](docs/curriculum/study-paths.md) for a suggested order.
+5. Keep [GLOSSARY.md](GLOSSARY.md) nearby for shared terms.
 
 ## What this repository is for
 

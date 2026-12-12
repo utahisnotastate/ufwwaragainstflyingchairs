@@ -184,7 +184,7 @@ A page is complete when a reader in the named audience can:
 
 ## Publishing notes
 
-The working tree is prepared as a repository. Publishing to a GitHub remote is a separate step that needs an explicit publish request and authenticated GitHub access. Until then, the files themselves are the shareable knowledge base.
+The public home for this knowledge base is [https://github.com/utahisnotastate/ufwwaragainstflyingchairs](https://github.com/utahisnotastate/ufwwaragainstflyingchairs). The files themselves remain the shareable library, and the GitHub repository is the online copy.
 
 ## Maintenance
 
